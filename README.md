@@ -1,0 +1,2 @@
+# Lesegomakofane
+Generative AI,WTC
